@@ -298,9 +298,9 @@ Wofür steht FAIR?
 ****************
 <img src="./images/fair2.jpg" width="450" align="right"> 
 
-Ein wichtiges Ziel des strukturierten Foschungsdatenmanagements ist es, Daten langfristig und personenunabhängig zugänglich, nachnutzbar und nachprüfbar zu halten.
+Daten und Lehrmaterialien sollen langfristig und personenunabhängig zugänglich, nachnutzbar und nachprüfbar gehalten werden.
 
-Die [**FAIR-Prinzpien**](https://www.nature.com/articles/sdata201618) dienen als Leitfaden für die Auswahl von Handlungsoptionen, die sicherstellen sollen, dass die im Rahmen von Forschung geschaffenen digitalen Artefakte auffindbar, zugänglich, interoperabel und wiederverwendbar sind.
+Mit den [**FAIR-Prinzpien**](https://www.nature.com/articles/sdata201618) besteht ein Leitfaden für den Umgang mit Forschungsdaten, der auch auf Lehrmaterialien angewendet werden kann, um diese auffindbar, zugänglich, interoperabel und wiederverwendbar zu machen.
 
 <small>Illustration: Patrick Hochstenbach in Engelhardt, Claudia et. al. (2021).</small>
 
