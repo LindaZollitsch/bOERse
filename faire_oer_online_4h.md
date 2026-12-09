@@ -231,12 +231,19 @@ _OER können der Auslöser für Innovation und neue Lenrformen des 21. Jahrhunde
 
 <p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
-Welche Probleme seht ihr im OER-Ansatz?
+
+{{1}}
+********************
+
+Welche Kritik habt ihr am OER-Ansatz?
 ---
 
 -----
 
-{{1}}
+
+********************
+
+{{2-1}}
 ********************
 
 | Ebene                               | Kernaussage                                                                             |
@@ -247,6 +254,15 @@ Welche Probleme seht ihr im OER-Ansatz?
 | Auffindbarkeit                      | "_Ich finde keine Inhalte, die ich in meiner Lehre gewinnbringend integrieren kann!_"   |
 | <!-- Style="color:red" --> Aufwand  | <!-- Style="color:red" --> "_Da muss man ja Informatik studiert haben!_"                |
 | <!-- Style="color:red" -->Abdeckung | <!-- Style="color:red" -->"_Da fehlen mir aber die Schnittstellen für meine Tools XY!_" |
+
+********************
+
+
+{{1}}
+********************
+
+Was wären aus eurer Sicht mögliche Argumente, um dieser Kritik zu begegnen?
+---
 
 ********************
 
