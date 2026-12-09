@@ -232,7 +232,7 @@ _OER können der Auslöser für Innovation und neue Lenrformen des 21. Jahrhunde
 <p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
 
-{{1}}
+{{1-2}}
 ********************
 
 Welche Kritik habt ihr am OER-Ansatz?
@@ -243,7 +243,7 @@ Welche Kritik habt ihr am OER-Ansatz?
 
 ********************
 
-{{2-1}}
+{{2}}
 ********************
 
 | Ebene                               | Kernaussage                                                                             |
@@ -258,7 +258,7 @@ Welche Kritik habt ihr am OER-Ansatz?
 ********************
 
 
-{{1}}
+{{3}}
 ********************
 
 Was wären aus eurer Sicht mögliche Argumente, um dieser Kritik zu begegnen?
