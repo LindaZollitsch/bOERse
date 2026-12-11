@@ -296,7 +296,7 @@ Wofür steht FAIR?
 
 {{0-1}}
 ****************
-<img src="./images/fair2.jpg" width="450" align="right"> 
+<img src="./images/boerse_fair.png" width="450" align="right"> 
 
 Daten und Lehrmaterialien sollen langfristig und personenunabhängig zugänglich, nachnutzbar und nachprüfbar gehalten werden.
 
