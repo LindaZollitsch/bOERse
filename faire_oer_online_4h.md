@@ -55,7 +55,7 @@ FDM-SH bOERse wurde als Umsetzungsprojekt im Rahmen des Digitalisierungsprogramm
 
 ![Hintergrund](./images/background.png)
 
-<p class = "footer"> <^Das Bild wurde mit AI erstellt^></p>
+<p class = "footer"> <Dieses Bild wurde mit AI erstellt></p>
 
 ## Kennenlernen
 
