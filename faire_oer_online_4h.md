@@ -42,14 +42,13 @@ FDM-SH bOERse wurde als Umsetzungsprojekt im Rahmen des Digitalisierungsprogramm
 
 -----
 
-> To see this document as an interactive LiaScript rendered version, click on the
-> following link/badge:
+> Um dieses Dokument als interaktive, mit LiaScript gerenderte Version anzuzeigen, klicken Sie auf den folgenden Link / das folgende Symbol:
 >
 > [![LiaScript](https://raw.githubusercontent.com/LiaScript/LiaScript/master/badges/course.svg)](https://liascript.github.io/course/?https://raw.githubusercontent.com/LindaZollitsch/bOERse/main/workshop_online_4h.md#1)
 >
-> If you have questions, please contact us: [Central Research Data Management](https://www.uni-kiel.de/de/universitaet/handlungsfelder/digitale-transformation/forschungsdatenmanagement)
+> Sollten Sie Fragen haben, wenden Sie sich bitte an uns: [Zentrales Forschungsdatenmanagement](https://www.uni-kiel.de/de/universitaet/handlungsfelder/digitale-transformation/forschungsdatenmanagement)
 >
-> This work is licenced under CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+> Dieses Werk unterliegt der CC-BY 4.0-Lizenz. (https://creativecommons.org/licenses/by/4.0/)
 
 
 ## Willkommen
@@ -854,6 +853,8 @@ https://av.tib.eu/
 ---
 
 FDM-SH bOERse wird als Umsetzungsprojekt im Rahmen des Digitalisierungsprogramms 4.0 des Landes Schleswig-Holstein gefördert.
+
+![Logos](./images/logo_komplett.png)
 
 ********************
 
