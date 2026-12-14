@@ -34,9 +34,10 @@ alert("Haftungsausschluss: Bitte beachten Sie, dass Sie das CAU-Netzwerk verlass
 FAIRify your OER: Mit dem Forschungsdatenmanagement zu offenen und nachnutzbaren Lehrmaterialien
 ---
 
-Alle Abbilungen wurden, soweit nicht anders vermerkt, von Cleo Michelsen erstellt.
+Alle Abbildungen wurden, soweit nicht anders vermerkt, von Cleo Michelsen erstellt.
 
 FDM-SH bOERse wurde als Umsetzungsprojekt im Rahmen des Digitalisierungsprogramms 4.0 des Landes Schleswig-Holstein gefördert.
+
 ![Logos](./images/logo_komplett.png)
 
 -----
