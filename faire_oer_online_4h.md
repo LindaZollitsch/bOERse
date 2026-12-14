@@ -34,7 +34,10 @@ alert("Haftungsausschluss: Bitte beachten Sie, dass Sie das CAU-Netzwerk verlass
 FAIRify your OER: Mit dem Forschungsdatenmanagement zu offenen und nachnutzbaren Lehrmaterialien
 ---
 
+Alle Abbilungen wurden, soweit nicht anders vermerkt, von Cleo Michelsen erstellt.
+
 FDM-SH bOERse wurde als Umsetzungsprojekt im Rahmen des Digitalisierungsprogramms 4.0 des Landes Schleswig-Holstein gefördert.
+![Logos](./images/logo_komplett.png)
 
 -----
 
@@ -47,14 +50,12 @@ FDM-SH bOERse wurde als Umsetzungsprojekt im Rahmen des Digitalisierungsprogramm
 >
 > This work is licenced under CC-BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
 ## Willkommen
 
 ![Hintergrund](./images/background.png)
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
-
+<p class = "footer"> <^Das Bild wurde mit AI erstellt^></p>
 
 ## Kennenlernen
 
@@ -69,7 +70,6 @@ Warum seid ihr hier?
 Was interessiert euch besonders am Thema?
 ---
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
 ## Workshopregeln
 
@@ -83,8 +83,6 @@ Was interessiert euch besonders am Thema?
 - Beteiligt euch aktiv.
 - Lasste Fehler zu -> positive Fehlerkultur.
 - Gebt Bescheid, wenn ihr eine Pause benötigen.
-
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
 ## Agenda
 
@@ -106,7 +104,6 @@ Was interessiert euch besonders am Thema?
 
 * Abschluss
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
 ## Beschreibung
 
@@ -120,7 +117,6 @@ Genau hier setzt dieser Workshop an: Wir führen euch in zentrale Konzepte zu OE
 
 ---
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
 ## Limitation 🚧
 
@@ -130,21 +126,18 @@ Genau hier setzt dieser Workshop an: Wir führen euch in zentrale Konzepte zu OE
 
 - Es ist erwünscht, eigene Beispiele in die Diskussion mit einzubringen.
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
 # Theoretische Einführung
 
 ![FAIR, OER](./images/OER-FAIR.png)
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
 ## Open Educational Resources (OER)
 
 ![OER Logo](/images/OER.png)<!--style = "width: 300px;"-->
 
-^This logo is a CC0/Public Domain OER logo which can be used and adapted freely. It is based on an original design from "leomaria", Berlin.^
+^This logo is a CC0/Public Domain OER logo which can be used and adapted freely. It is based on an original design from "leomaria", Berlin^
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
 ### Was ist das?
 
@@ -156,7 +149,6 @@ Lernende können den Begriff OER erläutern.*
 
 --->
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
 {{0-1}}
 ********************
@@ -229,8 +221,6 @@ _OER können der Auslöser für Innovation und neue Lenrformen des 21. Jahrhunde
 
 ### Kritik am OER-Ansatz
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
-
 
 {{1-2}}
 ********************
@@ -239,7 +229,6 @@ Welche Kritik habt ihr am OER-Ansatz?
 ---
 
 -----
-
 
 ********************
 
@@ -268,7 +257,6 @@ Was wären aus eurer Sicht mögliche Argumente, um dieser Kritik zu begegnen?
 
 ### OER in a nutshell
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
 OER bezeichnen Bildungsmaterialien mit folgenden Eigenschaften:
 ---
@@ -288,11 +276,9 @@ Wofür steht FAIR?
 ---
 ![Fragezeichen](/images/FragezeichenTyp.jpg)<!--style = "width: 100px;"-->
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
 ### Was ist das?
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
 {{0-1}}
 ****************
@@ -365,7 +351,6 @@ Das Ziel von FAIR ist es, die Wiederverwendung von Daten zu optimieren. Um dies 
 
 ^Lehmann, Sebastian B. C.; Altemeier, Franziska; Nina, Düvel, 2026, Nachhaltige Wissenschaft mit Forschungsdatenmanagement - Eine Einführung für Betreuende von Qualifizierungsarbeiten, doi.org/10.25625/EKEEFB, GRO.data, V2^
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
 #### Exkurs: Was sind eigentlich Metadaten?
 
@@ -397,7 +382,6 @@ Metdata sind...
 
 ***************
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
 ## FAIRe OER: zwei Beispiele
 
@@ -425,7 +409,6 @@ Metdata sind...
 
 **********************
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
 ### Am Beispiel des "I": Dateiformate 
 
@@ -451,8 +434,6 @@ https://answergarden.ch/5231834
 
 ***
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
-
 #### Empfohlene Dateiformate für Forschungsdaten
 
 | Datenformat | Empfohlen | in besonderen Fällen | nicht empfohlen |
@@ -464,7 +445,6 @@ https://answergarden.ch/5231834
 
 https://ianus-fdz.de/it-empfehlungen/dateiformate/index/
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
 ### Am Beispiel des "R": Lizenzen
 
@@ -510,10 +490,6 @@ Ergebnisse
 
 **************************
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
-
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
-
 ### Was sind Lizenzen und warum brauchen wir diese?
 
 {{0-2}}
@@ -551,8 +527,6 @@ Das hierunter bekannteste Lizenzsystem sind die [Creative Commons Lizenzen](http
 Weitere Informationen auf forschungsdaten.info: https://forschungsdaten.info/themen/rechte-und-pflichten/forschungsdaten-veroeffentlichen/creative-commons-lizenzen/
 
 ********************
-
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
 #### Was für CC-Lizenzen gibt es?
 
@@ -632,8 +606,6 @@ Geeignete Hilfsmittel:
 
 ********************
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
-
 ### Metadaten und Metadatenlücken: Übung
 
 -----
@@ -662,7 +634,6 @@ Kommt wieder als Gruppe zusammen und teilt eure Ergebnisse mit.
 
 -----
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
 ## Step 2: Festlegen der zu schließende(n) Lücke(n)
 
@@ -678,7 +649,6 @@ Die FAIR-Prinzipien in ihrer Gesamtheit vollständig umzusetzen ist ein Prozess,
 
 -----
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
 ### Übung 2: Schwerpunkt setzen
 
@@ -712,7 +682,6 @@ Kommt wieder als Gruppe zusammen und teilt eure Ergebnisse mit.
 
 -----
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
 ## Step 3: Lücke schließen
 
@@ -731,8 +700,6 @@ zu Interoperable: Bei Veröffentlichung des Materials ein Dateiformat wählen, d
 zu Reusable: Bei Veröffentlichung des Materials eine entsprechende Lizenz mit angeben, die es den Nachnutzenden leicht macht zu erfahren, wie das Material nachgenutzt werden darf. Mögliche Lizenzen wären hier die CC-0 sowie die CC-BY Lizenzen.
 
 ********************
-
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
 ### Übung 3: Material und Metadaten überarbeiten
 
@@ -761,7 +728,6 @@ Beispiel 2 (Interoperable):
 
 ********************
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
 ## Step 4: FAIRe OER veröffentlichen
 
@@ -790,7 +756,6 @@ https://www.twillo.de/
 
 ********************
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
 ## Step 5: FAIRe OER nachnutzen
 
@@ -817,11 +782,9 @@ https://av.tib.eu/
 
 
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
 # Abschluss
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
 ## Reflexion und Feedback
 
@@ -833,7 +796,6 @@ https://av.tib.eu/
 
 - Wie war es allgemein?
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
 ## Informationen und Kontakte
 
@@ -894,7 +856,6 @@ FDM-SH bOERse wird als Umsetzungsprojekt im Rahmen des Digitalisierungsprogramms
 
 ********************
 
-<p class = "footer"> <img src="./images/logo_komplett.png"></p>
 
 
 ## Weiterführende Informationen
