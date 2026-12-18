@@ -413,26 +413,21 @@ Metdata sind...
 ### Am Beispiel des "I": Dateiformate 
 
 
-{{0-2}}
+{{0}}
 ***
 Nicht alle Dateiformate sind für die Langzeitarchivierung und Datenaustausch geeignet.
 ---
 
 ***
 
-{{1-2}}
+{{1}}
 ***
+
 Sammelt Dateiformate, mit denen ihr aktuell Materialien erstellt.
 
-https://answergarden.ch/5231834
 
 ***
 
-{{2-3}}
-***
-<iframe src="https://answergarden.ch/5231834" style="width:100%; height:600px; border: none;"></iframe>
-
-***
 
 #### Empfohlene Dateiformate für Forschungsdaten
 
@@ -448,7 +443,7 @@ https://ianus-fdz.de/it-empfehlungen/dateiformate/index/
 
 ### Am Beispiel des "R": Lizenzen
 
-{{1-2}}
+{{1}}
 **************************
 
 Welche Lizenzen oder Lizenzsysteme kennt ihr?
@@ -458,37 +453,7 @@ Welche Lizenzen oder Lizenzsysteme kennt ihr?
 
 **************************
 
-{{2-3}}
-**************************
 
-Zielscheibe: Lizenzen
----
-
-<div style="width:100%; height:70vh; min-height:600px;">
-  <iframe
-    src="https://oncoo.de/lemm"
-    style="width:100%; height:100%; border:none;"
-    title="ONCOO Zielscheibe">
-  </iframe>
-</div>
-
-**************************
-
-{{3}}
-**************************
-
-Ergebnisse
----
-
-<div style="width:100%; height:70vh; min-height:600px;">
-  <iframe
-    src="https://www.oncoo.de/t/lemm"
-    style="width:100%; height:100%; border:none;"
-    title="Ergebnisse der ONCOO Zielscheibe">
-  </iframe>
-</div>
-
-**************************
 
 ### Was sind Lizenzen und warum brauchen wir diese?
 
